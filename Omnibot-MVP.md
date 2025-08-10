@@ -36,3 +36,21 @@ Job functionality is defined in the C# language using standard utilities with an
 - `Dependency Versioning`, Jobs should clarify its dependencies and their versioning.
 - `Occurrence`, Jobs should self describe how often they should run.
 - There should be a way to `include` or `exclude` which bots are allowed to run a job as to prevent weaker computers from taking on tasks too demanding resulting in failure. Metrics regarding how well a computer performs a job should be saved to help identify possible improvements.
+
+## Job Structure
+
+**We need to separate this into what it looks like in database and what is send to the client in a package.**
+
+Possible structure for a job could look like:
+```json
+{
+  "Id": "550e8400-e29b-41d4-a716-446655440000",
+  "Name": "Sap Taps",
+  "Occurrence": {
+    // Some kind of structure denoting a datetime pattern for the job
+  },
+  "Configuration": {
+    // Some kind of custom flexible structure for the job for configuration
+  }
+}
+```
