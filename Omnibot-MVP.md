@@ -32,7 +32,3 @@ Job functionality is defined in the C# language using standard utilities with an
 ### Requirements
 
 - `Job Storage`, Jobs should be stored in a directory under the application like `cache/jobs` where each job has its own folder.
-
-## Statutes
-
-- asdasd
