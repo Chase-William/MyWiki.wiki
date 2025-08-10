@@ -17,7 +17,7 @@ The server executable manages groups of bots and the delegation of their jobs. I
 -  Accepts connecting clients and adds them to their respective group.
 -  Manages the queue of jobs for a given group.
 -  `Job Delegation`, Delegates jobs to connected clients.
-  - Can delegate multiple jobs to a single client using their local queue under certain circumstances.
+  - Can delegate multiple jobs to a single client using their local queue under [certain circumstances](https://github.com/Chase-William/MyWiki/wiki/Statutes#omi-0001).
 
 ### Rules
 
