@@ -23,7 +23,9 @@ The server executable manages groups of bots and the delegation of their jobs. I
 
 ## Database
 
+**Provide a diagram describing how jobs, accounts and machines all fit together in persistent storage.**
 
+**We shouldn't lump an account/machine together as a bot, they should be separate and we should tie metrics to the hardware and account that were used when running a specific version of a job.**
 
 ## Jobs
 
