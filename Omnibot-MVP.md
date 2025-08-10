@@ -32,5 +32,7 @@ Job functionality is defined in the C# language using standard utilities with an
 ### Requirements
 
 - `Job Storage`, Jobs should be stored in a directory under the application like `cache/jobs` where each job has its own folder.
-- `Job Versioning`, Each job should have incremental versioning allowing client and server to decide if a download is necessary.
-- `Dependency Versioning`, Each job should clarify its dependencies and their versioning.
+- `Job Versioning`, Jobs should have incremental versioning allowing client and server to decide if a download is necessary.
+- `Dependency Versioning`, Jobs should clarify its dependencies and their versioning.
+- `Occurrence`, Jobs should self describe how often they should run.
+- There should be a way to `include` or `exclude` which bots are allowed to run a job as to prevent weaker computers from taking on tasks too demanding resulting in failure. Metrics regarding how well a computer performs a job should be saved to help identify possible improvements.
