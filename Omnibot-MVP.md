@@ -32,3 +32,5 @@ Job functionality is defined in the C# language using standard utilities with an
 ### Requirements
 
 - `Job Storage`, Jobs should be stored in a directory under the application like `cache/jobs` where each job has its own folder.
+- `Job Versioning`, Each job should have incremental versioning allowing client and server to decide if a download is necessary.
+- `Dependency Versioning`, Each job should clarify its dependencies and their versioning.
